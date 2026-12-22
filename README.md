@@ -43,6 +43,15 @@ eksempel.no,andre-eksempel.no##body,html:style(overflow: auto !important)
 Ikke legg inn globale regler som `###coiOverlay` eller globale
 nettverksblokker. Avgrens alltid regelen til nettstedet den er observert på.
 
+Unntaket er Cookiebot, hvis script blokkeres overalt. Banneret åpnes som en
+modal `<dialog>`, som gjør resten av siden umulig å klikke og scrolle selv når
+dialogen er skjult med CSS. Brekker et nettsted uten scriptet, gi det et
+unntak i stedet for å fjerne blokken:
+
+```text
+@@||consent.cookiebot.eu^$script,domain=eksempel.no
+```
+
 ## Vedlikehold
 
 Kjør den lokale, avhengighetsfrie kontrollen før du publiserer endringer:

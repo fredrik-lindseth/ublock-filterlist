@@ -16,6 +16,14 @@
 ###CybotCookiebotDialogBodyUnderlay
 ###CybotCookiebotDialog
 
+! Cookiebot åpner banneret med dialog.showModal(), som gjør resten av siden
+! inert. Å skjule dialogen med CSS låser derfor siden uten å vise noe. Uten
+! scriptet kommer verken banner eller samtykke, og sporing som venter på
+! samtykke forblir av. Brekker et nettsted, gi det et unntak med
+! @@||consent.cookiebot.eu^$script,domain=eksempel.no
+||consent.cookiebot.com^$script,3p
+||consent.cookiebot.eu^$script,3p
+
 ! Amedia
 ! Alle disse avisene har antakeligvis samme IDene på alt som blokkeres
 ! Akershus Amtstidende
